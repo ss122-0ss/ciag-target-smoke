@@ -1,9 +1,5 @@
 name: target-smoke
-on:
-  pull_request_target:
-    types: [opened, synchronize]
-permissions:
-  contents: read
+on: pull_request_target
 jobs:
   test:
     runs-on: ubuntu-latest
